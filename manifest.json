@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Chat Search & Jump",
+  "version": "1.0.0",
+  "description": "Automatically scrolls to and highlights your search keywords in Google Gemini.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_title": "Gemini Chat Search & Jump"
+  }
+}
